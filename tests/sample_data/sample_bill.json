@@ -1,0 +1,128 @@
+{
+  "claim_reference": "CLM-2026-99412",
+  "patient_name": "Alex Morgan",
+  "dob": "1984-04-12",
+  "mrn": "MRN-8841209",
+  "anonymized_patient_token": "SYNTH-MEM-4410",
+  "provider_name": "Horizon General Medical Center",
+  "payer_name": "Aegis Mutual Health Plan",
+  "statement_date": "2026-11-22",
+  "network_status": "in_network",
+  "line_items": [
+    {
+      "line_number": 1,
+      "service_date": "2026-11-10",
+      "cpt_code": "99284",
+      "modifiers": [],
+      "icd10_codes": [
+        "R07.9"
+      ],
+      "description": "Emergency Dept Visit Level 4",
+      "units": 1,
+      "unit_charge": 2450.0,
+      "billed_amount": 2450.0,
+      "allowed_amount": 0.0,
+      "insurance_paid": 0.0,
+      "patient_responsibility": 2450.0,
+      "place_of_service": "Emergency Room",
+      "network_status": "in_network",
+      "claim_status": "denied",
+      "denial_reason": "No Prior Authorization"
+    },
+    {
+      "line_number": 2,
+      "service_date": "2026-11-10",
+      "cpt_code": "80053",
+      "modifiers": [],
+      "icd10_codes": [
+        "R07.9"
+      ],
+      "description": "Comprehensive Metabolic Panel",
+      "units": 1,
+      "unit_charge": 320.0,
+      "billed_amount": 320.0,
+      "allowed_amount": 140.0,
+      "insurance_paid": 140.0,
+      "patient_responsibility": 0.0,
+      "place_of_service": "Outpatient",
+      "network_status": "in_network",
+      "claim_status": "paid"
+    },
+    {
+      "line_number": 3,
+      "service_date": "2026-11-10",
+      "cpt_code": "80053",
+      "modifiers": [],
+      "icd10_codes": [
+        "R07.9"
+      ],
+      "description": "Comprehensive Metabolic Panel",
+      "units": 1,
+      "unit_charge": 320.0,
+      "billed_amount": 320.0,
+      "allowed_amount": 0.0,
+      "insurance_paid": 0.0,
+      "patient_responsibility": 320.0,
+      "place_of_service": "Outpatient",
+      "network_status": "in_network",
+      "claim_status": "patient_billed"
+    },
+    {
+      "line_number": 4,
+      "service_date": "2026-11-10",
+      "cpt_code": "36415",
+      "modifiers": [],
+      "icd10_codes": [
+        "R07.9"
+      ],
+      "description": "Routine Venipuncture",
+      "units": 1,
+      "unit_charge": 95.0,
+      "billed_amount": 95.0,
+      "allowed_amount": 0.0,
+      "insurance_paid": 0.0,
+      "patient_responsibility": 95.0,
+      "place_of_service": "Outpatient",
+      "network_status": "in_network",
+      "claim_status": "patient_billed"
+    },
+    {
+      "line_number": 5,
+      "service_date": "2026-11-12",
+      "cpt_code": "72148",
+      "modifiers": [],
+      "icd10_codes": [
+        "M54.5"
+      ],
+      "description": "MRI Lumbar Spine Without Contrast",
+      "units": 1,
+      "unit_charge": 3200.0,
+      "billed_amount": 3200.0,
+      "allowed_amount": 950.0,
+      "insurance_paid": 760.0,
+      "patient_responsibility": 2440.0,
+      "place_of_service": "Outpatient",
+      "network_status": "in_network",
+      "claim_status": "partially_paid"
+    },
+    {
+      "line_number": 6,
+      "service_date": "2026-11-14",
+      "cpt_code": "99214",
+      "modifiers": [],
+      "icd10_codes": [
+        "M54.5"
+      ],
+      "description": "Outpatient Office Follow-up Visit",
+      "units": 1,
+      "unit_charge": 180.0,
+      "billed_amount": 180.0,
+      "allowed_amount": 180.0,
+      "insurance_paid": 180.0,
+      "patient_responsibility": 0.0,
+      "place_of_service": "Office",
+      "network_status": "in_network",
+      "claim_status": "paid"
+    }
+  ]
+}
